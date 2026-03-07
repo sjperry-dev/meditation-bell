@@ -1,6 +1,7 @@
 # Meditation Bell
 
 A simple meditation timer built with Next.js.
+![App Screenshot](public/Screenshot%202026-03-07%20at%2011.28.51%E2%80%AFPM.png)
 
 ## What It Does
 
