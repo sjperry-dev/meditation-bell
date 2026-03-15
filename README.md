@@ -30,8 +30,6 @@ Open `http://localhost:3000` in your browser.
 
 - `npm run dev` - start development server
 - `npm run build` - build for production
-- `npm run start` - run production build
-- `npm run lint` - run ESLint
 
 ## Project Structure
 
