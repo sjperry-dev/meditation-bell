@@ -1,40 +1,16 @@
 # Meditation Bell
 
-A simple meditation timer built with Next.js.
-![App Screenshot](public/Screenshot%202026-03-07%20at%2011.28.51%E2%80%AFPM.png)
+A small repeating timer I built with Next.js and TypeScript. Choose an interval from 5 to 30 minutes and click the bell. It rings straight away, then again at the end of each interval.
 
-## What It Does
+![Meditation Bell with the countdown and interval selector](public/Screenshot%202026-03-07%20at%2011.28.51%E2%80%AFPM.png)
 
-- Lets you choose a bell interval in minutes.
-- Starts a countdown when you click the bell.
-- Plays a bell sound at the selected interval.
-- Resets and continues looping after each ring.
+Clicking the bell again rings it and restarts the countdown. Changing the interval resets the countdown without ringing the bell. It defaults to 20 minutes.
 
-## Tech Stack
+## Run locally
 
-- Next.js (App Router)
-- React
-- TypeScript
-- Tailwind CSS
-
-## Run Locally
-
-```bash
+```sh
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
-
-## Scripts
-
-- `npm run dev` - start development server
-- `npm run build` - build for production
-
-## Project Structure
-
-- `app/page.tsx` - main page and app layout
-- `app/components/Bell.tsx` - bell UI and timer logic
-- `app/components/DropDown.tsx` - interval selector
-- `public/audio/meditationBell.mp3` - bell sound file
-- `public/bell.png` - bell icon
+Open [localhost:3000](http://localhost:3000). The countdown and audio are in [BellTimer](app/components/Bell.tsx). It counts down one second at a time, so the timer can drift if the browser slows down a background tab.
