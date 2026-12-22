@@ -1,17 +1,11 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import "tailwindcss";
 
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "Meditation Bell",
-  description: "A mindfullness bell which rings at user-specified intervals",
+  description: "A repeating meditation timer with a bell every 5 to 30 minutes",
 };
 
 export default function RootLayout({
